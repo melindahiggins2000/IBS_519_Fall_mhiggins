@@ -198,4 +198,5 @@ Packages needed:
 * [Book: Statistical Inference via Data Science](https://moderndive.com/)
 * [Book: The Epidemiologist R Handbook](https://epirhandbook.com/en/index.html)
 * [Book/Course: Stat 545](https://stat545.com/)
+* [TIDAL Course - My R Modules](https://melindahiggins2000.github.io/emory_tidal_Rlectures/)
 
